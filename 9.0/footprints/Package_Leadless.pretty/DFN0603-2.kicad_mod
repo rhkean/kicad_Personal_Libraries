@@ -1,0 +1,237 @@
+(footprint "DFN0603-2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "DSN package size 0603 2 pins")
+	(tags "DSN 0603-2 pins SOD962-2")
+	(property "Reference" "D813"
+		(at 0 -1.2 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d96e398e-8738-4cf8-84d3-222491b4aa13")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "PMEG4002ESFYL"
+		(at 0 1.6 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8e7f8d5b-5c6b-413d-91fb-28818b521780")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17090b7a-d08b-4281-bc7e-a5f79b491731")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Schottky diode, small symbol, filled shape"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c48ac229-ea4f-4ee7-b989-57a2536edc88")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Nexperia USA Inc."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "35f5f544-f0ec-400b-b40b-df009cce80b4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part Number" "PMEG4002ESFYL"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1421094-5da9-499c-b04d-d3d378286962")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC" "C22435168"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f161ec8-ce6f-42cc-92e5-373fb889f924")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Distributor Link 1" "https://www.digikey.com/en/products/detail/nexperia-usa-inc/PMEG4002ESFYL/5395786"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "887e55f1-e934-4318-a01f-616ac625f170")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Distributor Link 2" "https://www.mouser.com/ProductDetail/Nexperia/PMEG4002ESFYL?qs=Yna0arPQ0CSta5CQy4fS5A%3D%3D"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46e14b97-c2d5-4a10-9a7f-7f546bdb0a5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_poly
+		(pts
+			(xy -0.5 -0.35) (xy -0.5 0.15) (xy -0.3 0.35) (xy 0.5 0.35) (xy 0.5 -0.35)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "11642a18-e1ea-4840-9be0-6b956f178f93")
+	)
+	(fp_rect
+		(start -0.5 -0.35)
+		(end 0.5 0.35)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c4489539-0b2e-4ce9-b152-a3541d0d30d6")
+	)
+	(fp_line
+		(start -0.32 0.08)
+		(end -0.32 -0.16)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4b6a4df4-9f3d-4aa0-8409-8cf95369d8eb")
+	)
+	(fp_line
+		(start -0.32 0.08)
+		(end -0.24 0.16)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "20c2e6ca-f48e-4dc2-b1b2-bdeb754640ee")
+	)
+	(fp_line
+		(start -0.31 -0.16)
+		(end 0.31 -0.16)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "078abf5f-177c-4a44-b545-24621b2b5f5e")
+	)
+	(fp_line
+		(start 0.32 -0.16)
+		(end 0.32 0.16)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "02eb7d61-df2a-4ac2-899a-ef620c8c654b")
+	)
+	(fp_line
+		(start 0.32 0.16)
+		(end -0.24 0.16)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "5b548547-5db4-4735-a69a-0424a126af3d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "04b6488b-c5d2-4996-8c29-c28a7448a001")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.19 0)
+		(size 0.23 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_paste_margin -0.05)
+		(uuid "cfc0b68f-9dae-4421-827b-07b68798aa88")
+	)
+	(pad "2" smd roundrect
+		(at 0.19 0)
+		(size 0.23 0.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_paste_margin -0.05)
+		(uuid "975344e7-1124-4299-9ae9-e48b73ca602e")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_3DMODEL_DIR}/SOD882.step"
+		(offset
+			(xyz 0.75 -0.4 0.7)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 -0 -90)
+		)
+	)
+)

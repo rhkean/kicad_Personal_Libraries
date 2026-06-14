@@ -784,7 +784,7 @@
 		(clearance 0.1)
 		(uuid "a859355a-c7ee-4103-b39d-7d4ca4ee993d")
 	)
-	(pad "MP" smd roundrect
+	(pad "MP1" smd roundrect
 		(at -8.825 1.85)
 		(size 0.85 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
@@ -794,7 +794,7 @@
 		(clearance 0.1)
 		(uuid "17ad9c57-6ffd-4bf9-bab4-1f529b85692c")
 	)
-	(pad "MP" smd roundrect
+	(pad "MP2" smd roundrect
 		(at 8.825 1.85)
 		(size 0.85 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
