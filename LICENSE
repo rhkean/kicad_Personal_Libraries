@@ -58,6 +58,16 @@ F. Plugin metadata and icons
    (https://www.gnu.org/licenses/gpl-3.0.txt). Other plugin icons belong to
    their respective projects.
 
+G. QuinLED-ESP32 symbol and footprints, by Quindor / QuinLED (intermittech)
+   Path:    9.0/footprints/QuinLED.pretty/
+            9.0/symbols/QuinLED-ESP32.kicad_sym
+   Source:  https://quinled.info/quinled-esp32-kicad-files/
+   Licence: none stated. The source page says: "If you want to use one of the
+            QuinLED-ESP32 modules in one of your own projects you can use my
+            custom KiCad files". No further licence is granted here.
+   Changes: QuinLED-ESP32.kicad_mod is unmodified. QuinLED-ESP32_1.kicad_mod
+            and QuinLED-ESP32.kicad_sym are modified from the originals.
+
 
 ==============================================================================
 PART 1: CERN-OHL-W-2.0
