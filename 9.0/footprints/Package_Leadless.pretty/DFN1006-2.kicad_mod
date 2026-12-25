@@ -123,14 +123,14 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -0.8 0.575)
-		(end -0.8 0.575)
+		(start -0.9 0.475)
+		(end -0.9 0.475)
 		(stroke
 			(width 0.15)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "b809ce84-59b9-42d1-a4fa-05b7e94f4726")
+		(uuid "efb702fd-8adc-4cee-9a12-8726236f45fd")
 	)
 	(fp_poly
 		(pts
@@ -142,7 +142,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "f849c564-c694-48e6-9fb5-6f551aa1cf69")
+		(uuid "dfb0ec89-d9fb-46c9-afa1-f284854e70a6")
 	)
 	(fp_rect
 		(start -0.8 -0.45)
@@ -153,7 +153,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "5469239b-24ec-4217-9dc1-bccb0449bc2e")
+		(uuid "2b6618db-9e80-4799-90f7-b879b5437205")
 	)
 	(fp_poly
 		(pts
@@ -165,12 +165,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "6cff24d7-8ad1-4d63-b0bc-5495cf17ed91")
+		(uuid "935e1b35-f70c-4c17-9444-cdc717ba28f5")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "2db41bb7-f94b-4b5c-878a-20bfa1af8169")
+		(uuid "985ea3a3-182a-4a6f-8b5b-37028b6e3913")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -192,11 +192,11 @@
 			(max_width 2)
 			(curved_edges no)
 			(filter_ratio 0.9)
-			(enabled yes)
+			(enabled no)
 			(allow_two_segments yes)
 			(prefer_zone_connections yes)
 		)
-		(uuid "3c0ba2f3-09b2-4bf1-8fde-43a87168fb1a")
+		(uuid "d1af20a0-145e-4f6b-90eb-c3a11361301b")
 	)
 	(pad "2" smd roundrect
 		(at 0.4 0)
@@ -205,7 +205,7 @@
 		(roundrect_rratio 0.15)
 		(solder_mask_margin 0)
 		(solder_paste_margin -0.05)
-		(uuid "e173511a-8043-4577-a1bc-dffa0397710d")
+		(uuid "9e47fb32-a928-4e66-a2a4-3b10f6c42789")
 	)
 	(embedded_fonts no)
 	(model "${KICAD_USER_3DMODEL_DIR}/SOD882.step"

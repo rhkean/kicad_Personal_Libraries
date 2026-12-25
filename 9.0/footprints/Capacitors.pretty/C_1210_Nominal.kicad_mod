@@ -1,0 +1,229 @@
+(footprint "C_1210_Nominal"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "C1210_Nominal")
+	(tags "Capacitor 1210 Nominal")
+	(property "Reference" "REF**"
+		(at 0 -1.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b5c620bd-22c7-401b-b610-d8a3abc861b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "C_1210_Nominal"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7d3f0e23-0754-4576-bfde-142c16a66224")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "14130c34-7796-4427-b667-278c0d4e8c34")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d16fd7d2-0c9c-4953-84d6-3d1b289cbd25")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.325 -1.1775)
+		(end -2.325 1.1775)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "41ca7d51-2875-4de3-8355-9f82179ae1f9")
+	)
+	(fp_line
+		(start -0.6 -1.6)
+		(end -1.9025 -1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "aa46ead5-f006-4a24-9c03-e794571c8653")
+	)
+	(fp_line
+		(start -0.6 1.6)
+		(end -1.9025 1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "21f93d78-83fc-4e3c-a76a-3db540af11c6")
+	)
+	(fp_line
+		(start 0.6 -1.6)
+		(end 1.9025 -1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3b96cc3a-8a06-4a35-a50d-b0c9583692b0")
+	)
+	(fp_line
+		(start 0.6 1.6)
+		(end 1.9025 1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "32f3c3e1-2a1e-42d7-abcc-4293d53e1faf")
+	)
+	(fp_line
+		(start 2.325 -1.1775)
+		(end 2.325 1.1775)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "580fb83a-0adf-4c24-bcf4-b0fa6b9c4bf0")
+	)
+	(fp_arc
+		(start -2.325 -1.1775)
+		(mid -2.201253 -1.476253)
+		(end -1.9025 -1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d7dcd5a2-a991-48a9-9c5d-06b59b95411b")
+	)
+	(fp_arc
+		(start -1.9025 1.6)
+		(mid -2.201253 1.476253)
+		(end -2.325 1.1775)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f6e954c3-1f53-4502-aa95-e866ed39aa44")
+	)
+	(fp_arc
+		(start 1.9025 -1.6)
+		(mid 2.201253 -1.476253)
+		(end 2.325 -1.1775)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "acd703a1-4ec8-4a4e-a190-1ed89a32e9ea")
+	)
+	(fp_arc
+		(start 2.325 1.1775)
+		(mid 2.201253 1.476253)
+		(end 1.9025 1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9cec68eb-e004-46ca-ac38-79cbd5de839d")
+	)
+	(fp_rect
+		(start -2.35 -1.6)
+		(end 2.35 1.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9c16d83d-4fe8-4673-8853-f74599c416f3")
+	)
+	(fp_rect
+		(start -1.6 -1.25)
+		(end 1.6 1.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3b417249-9d14-46cb-b2cf-d1ef1e23258b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ca614bc2-999a-4af8-aad0-3e8050d2cb29")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.5 0)
+		(size 1.15 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.05)
+		(solder_paste_margin -0.05)
+		(uuid "d47cdc24-aaff-4786-9c24-36fd4a60d8f7")
+	)
+	(pad "2" smd roundrect
+		(at 1.5 0)
+		(size 1.15 2.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0.05)
+		(solder_paste_margin -0.05)
+		(uuid "9836f3dc-50c6-48c5-bb26-c5e9fb538220")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1210_3225Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

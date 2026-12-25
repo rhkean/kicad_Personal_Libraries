@@ -59,15 +59,15 @@
 	)
 	(attr smd)
 	(fp_rect
-		(start -0.4 -0.25)
-		(end 0.4 0.25)
+		(start -0.45 -0.3)
+		(end 0.45 0.3)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "fb26fced-0673-413b-99c8-028b6a049310")
+		(uuid "3c11fbaf-c11b-4fcd-aeeb-5b166aa36e4e")
 	)
 	(fp_rect
 		(start -0.3 -0.15)
@@ -78,12 +78,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "c1f843e7-b5cf-4f87-b5d2-59c0abbaaa8d")
+		(uuid "433f3e48-0e43-4da1-b373-875818aa20ec")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 0)
+		(at 0 0 180)
 		(layer "F.Fab")
-		(uuid "e2ea3ddd-64d7-4993-bb68-ccbec1dde1d9")
+		(uuid "35d5f4cb-18db-4d42-92e4-0a7bc4935d66")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -96,18 +96,18 @@
 		(size 0.36 0.36)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(solder_mask_margin 0.05)
+		(solder_mask_margin 0)
 		(solder_paste_margin -0.05)
-		(uuid "b29dfae8-3d7b-4926-9450-21bb945ede18")
+		(uuid "09821a98-bed0-48d9-a497-2cd7c6525c01")
 	)
 	(pad "2" smd roundrect
 		(at 0.28 0)
 		(size 0.36 0.36)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.15)
-		(solder_mask_margin 0.05)
+		(solder_mask_margin 0)
 		(solder_paste_margin -0.05)
-		(uuid "f28f2feb-1fb8-4ee4-b788-7d4e61578a1d")
+		(uuid "caae6ab6-c09a-4169-821f-63d39adf20bd")
 	)
 	(embedded_fonts no)
 	(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
