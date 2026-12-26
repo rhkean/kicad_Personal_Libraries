@@ -275,15 +275,15 @@
 		(uuid "3f5d0efd-65ad-4c95-9a3d-3b7ab6446043")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMODEL_DIR}/SOD882.step"
+	(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-882.step"
 		(offset
-			(xyz 0.75 -0.4 0.7)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 90 -0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )

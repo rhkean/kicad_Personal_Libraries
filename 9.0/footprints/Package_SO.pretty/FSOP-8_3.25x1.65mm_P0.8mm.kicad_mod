@@ -361,12 +361,12 @@
 		(uuid "e85d7e4a-db80-41d1-9ee5-18775c4de1c8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMODEL_DIR}/FSOP8_WDS.step"
+	(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
 		(offset
 			(xyz 0 0 0)
 		)
 		(scale
-			(xyz 1 1 1)
+			(xyz 0.467 0.63 0.6)
 		)
 		(rotate
 			(xyz 0 0 0)

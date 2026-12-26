@@ -246,15 +246,15 @@
 		(uuid "184d80ba-c032-46d2-8fd6-8c5891a9cb3f")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMODEL_DIR}/PICOSTAR3_YJN_TEX.step"
+	(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_PicoStar_DFN-3_0.69x0.60mm.step"
 		(offset
-			(xyz 0 -0 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz 0 0 0)
 		)
 	)
 )

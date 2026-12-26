@@ -422,15 +422,15 @@
 		(uuid "ad492f28-8d5f-415c-acc1-38a7fa467163")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMODEL_DIR}/LED_3.0x3.0mm_Lens.step"
+	(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_Cree-XHP50_12V_HighDensity.step"
 		(offset
-			(xyz 0 0 0.05)
+			(xyz 0 0 0)
 		)
 		(scale
-			(xyz 1 1 1)
+			(xyz 0.6 0.6 0.5)
 		)
 		(rotate
-			(xyz -0 -0 90)
+			(xyz 0 0 0)
 		)
 	)
 )
