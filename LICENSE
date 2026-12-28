@@ -14,6 +14,9 @@ here, any notice in the file itself, or its original source, takes precedence.
 
 THIRD-PARTY MATERIAL
 
+The plugin files in items A, B and F were removed from this repository on
+2026-12-28. They remain in its earlier versions, so their terms are kept here.
+
 A. kicad-jlcpcb-tools, Copyright (c) 2022 bouni
    Path:    9.0/scripting/plugins/kicad-jlcpcb-tools/
    Licence: MIT (Part 2A), except as noted in B
