@@ -1,2 +1,13 @@
+# KiCad backups and caches
 *.bak
-9.0/3rdparty/plugins
+*-backups/
+*.lck
+fp-info-cache
+__pycache__/
+
+# KiCad creates these folders for each version; only 3dmodels, footprints,
+# symbols and template hold custom work
+/*/3rdparty/
+/*/plugins/
+/*/projects/
+/*/scripting/
