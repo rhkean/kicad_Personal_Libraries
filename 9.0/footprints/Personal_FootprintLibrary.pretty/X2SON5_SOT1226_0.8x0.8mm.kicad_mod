@@ -208,15 +208,15 @@
 		(uuid "62bffcd7-730c-45fc-9770-d9d941526067")
 	)
 	(embedded_fonts no)
-	(model "${KICAD_USER_3DMODEL_DIR}/X2SON5.STEP"
+	(model "${KICAD_USER_3DMODEL_DIR}/74LV1T125GXH_X2SON5.step"
 		(offset
-			(xyz 0.5 -0.15 0.3)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 90 -0 -90)
+			(xyz 0 0 0)
 		)
 	)
 )
