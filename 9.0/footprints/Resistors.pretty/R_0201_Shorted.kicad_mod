@@ -1,0 +1,122 @@
+(footprint "R_0201_Shorted"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "0201 pads joined by a 0.1524 mm copper bridge (no part fitted). To fit a part, cut the bridge between the pads.")
+	(tags "Resistor SMD 0201 shorted net tie")
+	(property "Reference" "R*"
+		(at 0 -1.2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7dcaefcd-1580-4bdf-bb85-326997be0a6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
+	)
+	(property "Value" "R_0201_Shorted"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82a6e907-5db8-433a-8aab-0386edbdff63")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41bf7bcd-7c07-4a0f-9452-a59033b758f9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "0201 pads joined by a copper bridge"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e73ed3ee-0200-4da2-923b-b6db22ccb568")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(net_tie_pad_groups "1, 2")
+	(fp_rect
+		(start -0.45 -0.3)
+		(end 0.45 0.3)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "47afb28a-fef6-464d-b291-d06a3f765fe3")
+	)
+	(fp_rect
+		(start -0.3 -0.15)
+		(end 0.3 0.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "77feed20-bf4d-4f8f-9d90-7e6d0d055097")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "f10cfebf-4337-44fe-99db-c1990f5a8229")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(fp_line
+		(start -0.28 0)
+		(end 0.28 0)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.Cu")
+		(uuid "b5605d5b-ccf4-4b38-ae40-cd4bde1f92f9")
+	)
+	(pad "1" smd roundrect
+		(at -0.28 0)
+		(size 0.36 0.36)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0)
+		(uuid "e023a257-5136-43ac-8b62-cc64e2822337")
+	)
+	(pad "2" smd roundrect
+		(at 0.28 0)
+		(size 0.36 0.36)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(solder_mask_margin 0)
+		(uuid "548db6cf-e860-49b9-b6d1-6ef351c77e81")
+	)
+	(embedded_fonts no)
+)
